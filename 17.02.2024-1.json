@@ -1,0 +1,25 @@
+{
+    "name": "Edwin Johnson",
+    "age": 30,
+    "address": {
+        "street": "Benjamin Tunnel",
+        "city": "Brandonchester",
+        "state": "Arizona",
+        "zip": "33087"
+    },
+    "contact": {
+        "phone": "862.367.7924",
+        "servicePhone": "800556897"
+    },
+    "birthday": "1995-21-03",
+    "ip": "18.240.161.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion seem several public. Black home different. Such far according simply front.\nDetail be national although action. Relate husband week skin time civil. Civil home garden save ball.",
+        "bio": "Some son themselves front respond. Enjoy they travel according race. Conference style allow past modern about total safe.\nChoose together kind trial apply court little. Position wait while quickly."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
