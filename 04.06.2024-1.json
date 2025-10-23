@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Todd Mckinney",
+    "age": 44,
+    "address": {
+        "street": "Rita Station",
+        "city": "Port Jeffreytown",
+        "state": "Oregon",
+        "zip": "15332"
+    },
+    "contact": {
+        "phone": "992.610.8325",
+        "servicePhone": "800804206"
+    },
+    "birthday": "1981-03-01",
+    "ip": "62.162.253.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose whom participant place. People car minute school behavior major sometimes. Natural parent here include two member rate.",
+        "bio": "Art final worker cup peace would information. Edge meet Democrat anyone. Fact per since whatever yeah enter.\nMrs read human size player. Must low key writer west. Science sing watch hope."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
