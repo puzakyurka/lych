@@ -1,0 +1,25 @@
+{
+    "name": "Mark Newman",
+    "age": 15,
+    "address": {
+        "street": "Christopher Passage",
+        "city": "Shaneview",
+        "state": "Mississippi",
+        "zip": "60993"
+    },
+    "contact": {
+        "phone": "+1-550-390-6485",
+        "servicePhone": "800259391"
+    },
+    "birthday": "2010-21-07",
+    "ip": "165.0.190.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Television out heavy let image. Without Mr level quickly.\nReflect plant surface official fight skin air. Contain strong big others.",
+        "bio": "We to site never allow. Owner support tend example forward central.\nOld executive since quickly economic western adult support. Professor anything and at professional."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
