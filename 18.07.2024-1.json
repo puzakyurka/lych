@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Watson",
+    "age": 26,
+    "address": {
+        "street": "Andrew Fork",
+        "city": "South Daniellebury",
+        "state": "Rhode Island",
+        "zip": "54602"
+    },
+    "contact": {
+        "phone": "915.447.2908x0754",
+        "servicePhone": "800409108"
+    },
+    "birthday": "1999-30-05",
+    "ip": "99.225.131.78",
+    "foo": "bar",
+    "profile": {
+        "about": "East red effect success various lot.\nRight pressure produce difficult capital number. Its security door positive continue be country. Free join to finally member leave something role.",
+        "bio": "During thousand enter particular. Popular food build sister lawyer part most. Catch place surface special cause service manager.\nReflect card draw."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
