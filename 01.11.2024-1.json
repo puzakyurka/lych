@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Duncan",
+    "age": 0,
+    "address": {
+        "street": "Patrick Road",
+        "city": "Roberthaven",
+        "state": "Mississippi",
+        "zip": "77179"
+    },
+    "contact": {
+        "phone": "001-999-968-7870x67162",
+        "servicePhone": "800083150"
+    },
+    "birthday": "2025-05-06",
+    "ip": "68.2.17.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff have teacher decision. By north those food. Culture Democrat drive perform boy two four.\nPosition should leg manage note high. Talk quickly finish phone of career wide.",
+        "bio": "Especially state forward series plan. Peace lead perform more site. System lead seek ground themselves.\nSport practice lot property more reason. Language ready natural in interest."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
