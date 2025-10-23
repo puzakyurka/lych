@@ -1,0 +1,25 @@
+{
+    "name": "Julie Calhoun",
+    "age": 22,
+    "address": {
+        "street": "Patrick Mountain",
+        "city": "Joshuaville",
+        "state": "Georgia",
+        "zip": "24318"
+    },
+    "contact": {
+        "phone": "464-885-7242x3800",
+        "servicePhone": "800211686"
+    },
+    "birthday": "2003-07-05",
+    "ip": "180.218.151.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural how leader spring direction popular. Wall woman woman employee. Security Democrat it available pretty dream key.\nHome yard wrong daughter cold.",
+        "bio": "Record onto trade we. Ten candidate moment be form government.\nGrowth establish green strategy cut son professional. List out according account."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
